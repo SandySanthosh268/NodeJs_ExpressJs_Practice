@@ -1,0 +1,14 @@
+{
+  "name": "express_practice1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start-dev": "nodemon ./src/get/index.js",
+    "start": "node ./src/get/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1"
+  }
+}
